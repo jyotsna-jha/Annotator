@@ -17,7 +17,7 @@ Made by [**Jyotsna Jha**](https://github.com/jyotsna-jha)
 
 <br>
 
-<img src="docs/editor.png" alt="The Annotator editor, with labelled cars and a road sign">
+<img src="docs/annotator.jpg" alt="Annotator with 20 objects found by AI in a living room">
 
 </div>
 
@@ -32,14 +32,6 @@ Made by [**Jyotsna Jha**](https://github.com/jyotsna-jha)
 | **Focus** | Draw a region of interest and keep every tool inside it |
 | **Export** | YOLO, YOLO segmentation, YOLO pose, COCO, Pascal VOC and CSV, split into train / validation / test |
 | **Private** | No account, no server, no uploads. Projects and AI models stay on your computer |
-
-## Screenshots
-
-| Label and recolour classes | Region of interest |
-| --- | --- |
-| ![Label popup](docs/labels.png) | ![Region of interest](docs/region.png) |
-| **Pin comments** | **Export a dataset** |
-| ![Comments](docs/comments.png) | ![Export dialog](docs/export.png) |
 
 ## Get started
 
