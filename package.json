@@ -1,0 +1,42 @@
+{
+  "name": "annotator",
+  "private": true,
+  "version": "0.2.0",
+  "author": "Jyotsna Jha",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-runtime.mjs",
+    "models": "node scripts/get-models.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:web": "tsc --noEmit && vite build --mode web",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "app": "tauri dev",
+    "app:build": "tauri build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-fs": "^2.8.0",
+    "fflate": "^0.8.4",
+    "idb": "^8.0.4",
+    "lucide-react": "^1.96.0",
+    "mediabunny": "^1.66.8",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

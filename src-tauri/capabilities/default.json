@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Save an exported dataset to the file the user picks",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:allow-save", "fs:allow-open", "fs:allow-write", "fs:allow-remove"]
+}
